@@ -9,6 +9,6 @@
 Measures inequalities such as the Gini coefficient and plots Lorenz curves from (grouped) data frames.
 }
 \author{
-\strong{Maintainer}: Mizuki Uchida \email{uchidamizuki@vivaldi.net}
+\strong{Maintainer}: Mizuki Uchida \email{dev@uchidamizuki.com}
 
 }
